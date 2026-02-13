@@ -63,7 +63,7 @@ six==1.17.0
 snowflake-connector-python==3.16.0
 snowplow-tracker==1.1.0
 sortedcontainers==2.4.0
-sqlparse==0.5.3
+sqlparse==0.5.4
 text-unidecode==1.3
 tomlkit==0.13.3
 typing-inspection==0.4.1
