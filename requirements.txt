@@ -13,7 +13,7 @@ colorama==0.4.6
 cryptography==45.0.5
 daff==1.4.2
 dbt-adapters==1.16.3
-dbt-common==1.27.1
+dbt-common==1.34.2
 dbt-core==1.10.6
 dbt-extractor==0.6.0
 dbt-protos==1.0.348
